@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- Minimalist Mapúa-themed Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:121212,50:6E0D1B,100:C8102E&height=180&section=header&text=Justin%20Andre%20De%20Leon&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=BS%20Computer%20Engineering%20(AI)%20%C2%B7%20Map%C3%BAa%20University&descAlignY=62&descSize=16&descColor=E5E7EB" width="100%" />
+<!-- Minimalist Mapúa-themed Header Banner (Geometric Slice) -->
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:121212,50:6E0D1B,100:C8102E&height=180&section=header&text=Justin%20Andre%20De%20Leon&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=BS%20Computer%20Engineering%20%C2%B7%20Specialization%20in%20Artificial%20Intelligence&descAlignY=60&descSize=15&descColor=E5E7EB&animation=fadeIn" width="100%" />
 
 <p align="center">
   <i>"Just innovate. One line of code at a time."</i>
@@ -121,7 +121,7 @@
 
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=justinovate&theme=dark&background=0D1117&border=30363D&ring=C8102E&fire=C8102E&currStreakLabel=C8102E&sideNums=E5E7EB&currStreakNum=FFFFFF&dates=8B949E)](https://git.io/streak-stats)
 
-<!-- Minimalist Footer Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:121212,50:6E0D1B,100:C8102E&height=90&section=footer" width="100%" />
+<!-- Minimalist Footer (Geometric Slice) -->
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:121212,50:6E0D1B,100:C8102E&height=80&section=footer" width="100%" />
 
 </div>
