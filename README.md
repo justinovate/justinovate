@@ -1,14 +1,11 @@
 <div align="center">
 
-<h1>Justin Andre De Leon</h1>
-<p>
-  <b>BS Computer Engineering · Specialization in Artificial Intelligence</b><br />
-  <sub>Mapúa University &nbsp;|&nbsp; Edge AI • Computer Vision • Python Backends • Embedded Systems</sub>
-</p>
+<!-- Minimalist Mapúa-themed Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:121212,50:6E0D1B,100:C8102E&height=180&section=header&text=Justin%20Andre%20De%20Leon&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=BS%20Computer%20Engineering%20(AI)%20%C2%B7%20Map%C3%BAa%20University&descAlignY=62&descSize=16&descColor=E5E7EB" width="100%" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&pause=1200&color=C8102E&center=true&vCenter=true&width=520&lines=Just+innovate.+One+line+of+code+at+a+time.;Edge+AI+%26+Computer+Vision+Builder;Python+%2B+C%2B%2B+%2B+ONNX+Runtime;Building+from+Hardware+to+Cloud" alt="Typing SVG" />
-</a>
+<p align="center">
+  <i>"Just innovate. One line of code at a time."</i>
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/j-deleon/">
@@ -62,7 +59,7 @@
 
 <br /><br />
 
-#### `01 · CORE LANGUAGES & SYSTEMS`
+#### `CORE LANGUAGES & SYSTEMS`
 <table>
   <tr>
     <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="38" height="38" /><br /><sub><b>Python</b></sub></td>
@@ -77,7 +74,7 @@
 
 <br />
 
-#### `02 · AI, COMPUTER VISION & EDGE INFERENCE`
+#### `AI, COMPUTER VISION & EDGE INFERENCE`
 <table>
   <tr>
     <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="38" height="38" /><br /><sub><b>PyTorch</b></sub></td>
@@ -92,7 +89,7 @@
 
 <br />
 
-#### `03 · BACKEND, DATA & MLOPS`
+#### `BACKEND, DATA & MLOPS`
 <table>
   <tr>
     <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="38" height="38" /><br /><sub><b>FastAPI</b></sub></td>
@@ -107,7 +104,7 @@
 
 <br />
 
-#### `04 · WEB & CLIENT DELIVERY`
+#### `WEB & CLIENT DELIVERY`
 <table>
   <tr>
     <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="38" height="38" /><br /><sub><b>Next.js</b></sub></td>
@@ -120,23 +117,11 @@
 
 <br />
 
-<details>
-<summary><b>Personal Engineering Roadmap (Click to Expand)</b></summary>
-<br />
-
-| Track | Focus Areas | Goal |
-| :--- | :--- | :--- |
-| **Edge AI & CV** | YOLOv8 • INT8 PTQ Quantization • Multi-Label Classification • OpenCV | Real-time ARM64 CPU inference on Raspberry Pi 5 |
-| **Systems & C++** | Modern C++ • Linux (Ubuntu) • Memory & Threads • `pybind11` | Fast, reliable hardware-to-software pipelines |
-| **AI Backend & Data** | FastAPI • PostgreSQL (`pgvector`) • RAG Pipelines • Streaming APIs | Production-ready AI apps & client delivery |
-| **MLOps & Theory** | Docker • GitHub Actions • MLflow • Linear Algebra & Stats | Reproducible deployment & grad-school readiness |
-
-</details>
-
-<br />
-
 ## Activity
 
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=justinovate&theme=dark&background=0D1117&border=30363D&ring=C8102E&fire=C8102E&currStreakLabel=C8102E&sideNums=E5E7EB&currStreakNum=FFFFFF&dates=8B949E)](https://git.io/streak-stats)
+
+<!-- Minimalist Footer Wave -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:121212,50:6E0D1B,100:C8102E&height=90&section=footer" width="100%" />
 
 </div>
