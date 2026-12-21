@@ -1,24 +1,25 @@
 <div align="center">
 
-<!-- Header -->
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,50:6E0D1B,100:C8102E&height=175&section=header&text=Justin%20Andre%20De%20Leon&fontSize=38&fontColor=FFFFFF&fontAlignY=40&desc=BS%20Computer%20Engineering%20%C2%B7%20Specialization%20in%20Artificial%20Intelligence&descAlignY=64&descSize=14&descColor=E5E7EB&animation=fadeIn" width="100%" alt="Header" />
-
+<h1>Justin Andre De Leon</h1>
 <p>
-  <sub>Mapúa University &nbsp;|&nbsp; <i>"Just innovate. One line of code at a time."</i></sub>
+  <b>BS Computer Engineering · Specialization in Artificial Intelligence</b><br />
+  <sub>Mapúa University</sub>
 </p>
 
+<!-- Emphasized Typing Tagline -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&pause=1400&color=C8102E&center=true&vCenter=true&width=600&lines=Just+innovate.+One+line+of+code+at+a+time.;Edge+AI+%C2%B7+Computer+Vision+%C2%B7+Python+Backends;Building+from+Hardware+to+Cloud" alt="Typing SVG" />
+</a>
+
+<br />
+
+<!-- Clean Contact Row -->
 <p>
-  <a href="https://www.linkedin.com/in/j-deleon/">
-    <img src="https://img.shields.io/badge/LinkedIn-161B22?style=flat-square&logo=linkedin&logoColor=C8102E" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="https://justinovate.github.io/Portfolio-2026/">
-    <img src="https://img.shields.io/badge/Portfolio-161B22?style=flat-square&logo=googlechrome&logoColor=C8102E" alt="Portfolio" />
-  </a>
-  &nbsp;
-  <a href="mailto:justinandredeleon@gmail.com">
-    <img src="https://img.shields.io/badge/Email-161B22?style=flat-square&logo=gmail&logoColor=C8102E" alt="Email" />
-  </a>
+  <a href="https://www.linkedin.com/in/j-deleon/"><b>LinkedIn</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://justinovate.github.io/Portfolio-2026/"><b>Portfolio</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:justinandredeleon@gmail.com"><b>Email</b></a>
 </p>
 
 <br />
@@ -106,11 +107,23 @@
 
 <br />
 
+<details>
+<summary><b>Personal Engineering Roadmap (Click to Expand)</b></summary>
+<br />
+
+| Track | Focus Areas | Goal |
+| :--- | :--- | :--- |
+| **Edge AI & CV** | YOLOv8 • INT8 PTQ Quantization • Multi-Label Classification • OpenCV | Real-time ARM64 CPU inference on Raspberry Pi 5 |
+| **Systems & C++** | Modern C++ • Linux (Ubuntu) • Memory & Threads • `pybind11` | Fast, reliable hardware-to-software pipelines |
+| **AI Backend & Data** | FastAPI • PostgreSQL (`pgvector`) • RAG Pipelines • Streaming APIs | Production-ready AI apps & client delivery |
+| **MLOps & Theory** | Docker • GitHub Actions • MLflow • Linear Algebra & Stats | Reproducible deployment & grad-school readiness |
+
+</details>
+
+<br />
+
 ### Activity
 
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=justinovate&theme=dark&background=0D1117&border=30363D&ring=C8102E&fire=C8102E&currStreakLabel=C8102E&sideNums=E5E7EB&currStreakNum=FFFFFF&dates=8B949E)](https://git.io/streak-stats)
-
-<!-- Footer -->
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,50:6E0D1B,100:C8102E&height=85&section=footer" width="100%" alt="Footer" />
 
 </div>
