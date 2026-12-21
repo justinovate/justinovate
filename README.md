@@ -1,27 +1,17 @@
 <div align="center">
 
-<h1>Justin Andre De Leon</h1>
-<p>
-  <b>BS Computer Engineering · Specialization in Artificial Intelligence</b><br />
-  <sub>Mapúa University &nbsp;|&nbsp; Edge AI &nbsp;·&nbsp; Computer Vision &nbsp;·&nbsp; Python Backends &nbsp;·&nbsp; Embedded Systems</sub>
-</p>
-
-<p>
-  <i>"Just innovate. One line of code at a time."</i>
-</p>
-
-<p>
-  <a href="https://www.linkedin.com/in/j-deleon/"><b>LinkedIn</b></a>
-  &nbsp;&nbsp;•&nbsp;&nbsp;
-  <a href="https://justinovate.github.io/Portfolio-2026/"><b>Portfolio</b></a>
-  &nbsp;&nbsp;•&nbsp;&nbsp;
-  <a href="mailto:justinandredeleon@gmail.com"><b>Email</b></a>
-</p>
+<!-- Animated Terminal Prompt (No local SVG files needed) -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&pause=1400&color=00F0FF&center=true&vCenter=true&width=640&lines=justin%40mapua:~%24+whoami;BS+Computer+Engineering+%C2%B7+Specialization+in+AI;Edge+AI+%7C+Computer+Vision+%7C+Python+Backends;justin%40mapua:~%24+./run_innovation.sh" alt="Terminal Typing Animation" />
+</a>
 
 </div>
 
----
+```bash
+$ cat profile.yml
 
-```text
-[ Sensors / Camera ] ──▶ [ C++ / ONNX Runtime (Edge) ] ──▶ [ FastAPI + pgvector ] ──▶ [ Next.js UI ]
-     Hardware Layer              Inference Layer                 Backend & Data           Client Layer
+name:       "Justin Andre De Leon"
+degree:     "BS Computer Engineering · Specialization in Artificial Intelligence"
+university: "Mapúa University"
+motto:      "Just innovate. One line of code at a time."
+focus:      ["Edge AI", "Computer Vision", "Python Backends", "Embedded Systems"]
