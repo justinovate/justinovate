@@ -62,46 +62,59 @@
 
 <br /><br />
 
+#### `01 · CORE LANGUAGES & SYSTEMS`
 <table>
   <tr>
-    <td width="22%" align="left"><sub><b>LANGUAGES &amp;<br />SYSTEMS</b></sub></td>
-    <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="32" height="32" /><br /><sub>Python</sub></td>
-    <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="32" height="32" /><br /><sub>C++</sub></td>
-    <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="32" height="32" /><br /><sub>C</sub></td>
-    <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="32" height="32" /><br /><sub>TypeScript</sub></td>
-    <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="32" height="32" /><br /><sub>Linux</sub></td>
-    <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/raspberrypi/raspberrypi-original.svg" width="32" height="32" /><br /><sub>RPi 5</sub></td>
-    <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" width="32" height="32" /><br /><sub>Arduino</sub></td>
+    <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="38" height="38" /><br /><sub><b>Python</b></sub></td>
+    <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="38" height="38" /><br /><sub><b>C++</b></sub></td>
+    <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="38" height="38" /><br /><sub><b>C</b></sub></td>
+    <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="38" height="38" /><br /><sub><b>TypeScript</b></sub></td>
+    <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="38" height="38" /><br /><sub><b>Linux</b></sub></td>
+    <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/raspberrypi/raspberrypi-original.svg" width="38" height="38" /><br /><sub><b>RPi 5</b></sub></td>
+    <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" width="38" height="38" /><br /><sub><b>Arduino</b></sub></td>
   </tr>
+</table>
+
+<br />
+
+#### `02 · AI, COMPUTER VISION & EDGE INFERENCE`
+<table>
   <tr>
-    <td width="22%" align="left"><sub><b>AI, VISION &amp;<br />EDGE</b></sub></td>
-    <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="32" height="32" /><br /><sub>PyTorch</sub></td>
-    <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" width="32" height="32" /><br /><sub>OpenCV</sub></td>
-    <td align="center" width="76"><img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" width="32" height="32" /><br /><sub>HF</sub></td>
-    <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="32" height="32" /><br /><sub>Scikit</sub></td>
-    <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="32" height="32" /><br /><sub>NumPy</sub></td>
-    <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="32" height="32" /><br /><sub>Pandas</sub></td>
-    <td align="center" width="76"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c0/ONNX_logo_main.svg" width="32" height="32" /><br /><sub>ONNX</sub></td>
+    <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="38" height="38" /><br /><sub><b>PyTorch</b></sub></td>
+    <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" width="38" height="38" /><br /><sub><b>OpenCV</b></sub></td>
+    <td align="center" width="90"><img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" width="38" height="38" /><br /><sub><b>HuggingFace</b></sub></td>
+    <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="38" height="38" /><br /><sub><b>Scikit-Learn</b></sub></td>
+    <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="38" height="38" /><br /><sub><b>NumPy</b></sub></td>
+    <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="38" height="38" /><br /><sub><b>Pandas</b></sub></td>
+    <td align="center" width="90"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c0/ONNX_logo_main.svg" width="38" height="38" /><br /><sub><b>ONNX</b></sub></td>
   </tr>
+</table>
+
+<br />
+
+#### `03 · BACKEND, DATA & MLOPS`
+<table>
   <tr>
-    <td width="22%" align="left"><sub><b>BACKEND, DATA &amp;<br />MLOPS</b></sub></td>
-    <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="32" height="32" /><br /><sub>FastAPI</sub></td>
-    <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="32" height="32" /><br /><sub>Postgres</sub></td>
-    <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" width="32" height="32" /><br /><sub>Supabase</sub></td>
-    <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="32" height="32" /><br /><sub>Docker</sub></td>
-    <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="32" height="32" /><br /><sub>Git</sub></td>
-    <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" width="32" height="32" /><br /><sub>Actions</sub></td>
-    <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" width="32" height="32" /><br /><sub>AWS</sub></td>
+    <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="38" height="38" /><br /><sub><b>FastAPI</b></sub></td>
+    <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="38" height="38" /><br /><sub><b>PostgreSQL</b></sub></td>
+    <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" width="38" height="38" /><br /><sub><b>Supabase</b></sub></td>
+    <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="38" height="38" /><br /><sub><b>Docker</b></sub></td>
+    <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="38" height="38" /><br /><sub><b>Git</b></sub></td>
+    <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" width="38" height="38" /><br /><sub><b>Actions</b></sub></td>
+    <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" width="38" height="38" /><br /><sub><b>AWS</b></sub></td>
   </tr>
+</table>
+
+<br />
+
+#### `04 · WEB & CLIENT DELIVERY`
+<table>
   <tr>
-    <td width="22%" align="left"><sub><b>WEB &amp; CLIENT<br />DELIVERY</b></sub></td>
-    <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="32" height="32" /><br /><sub>Next.js</sub></td>
-    <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="32" height="32" /><br /><sub>React</sub></td>
-    <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="32" height="32" /><br /><sub>Tailwind</sub></td>
-    <td align="center" width="76"><img src="https://streamlit.io/images/brand/streamlit-mark-color.png" width="32" height="32" /><br /><sub>Streamlit</sub></td>
-    <td align="center" width="76"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" width="32" height="32" /><br /><sub>Vercel</sub></td>
-    <td align="center" width="76"></td>
-    <td align="center" width="76"></td>
+    <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="38" height="38" /><br /><sub><b>Next.js</b></sub></td>
+    <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="38" height="38" /><br /><sub><b>React</b></sub></td>
+    <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="38" height="38" /><br /><sub><b>Tailwind</b></sub></td>
+    <td align="center" width="90"><img src="https://streamlit.io/images/brand/streamlit-mark-color.png" width="38" height="38" /><br /><sub><b>Streamlit</b></sub></td>
+    <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" width="38" height="38" /><br /><sub><b>Vercel</b></sub></td>
   </tr>
 </table>
 
