@@ -1,7 +1,9 @@
 <div align="center">
 
-<!-- Minimalist Mapúa-themed Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:121212,50:6E0D1B,100:C8102E&height=180&section=header&text=Justin%20Andre%20De%20Leon&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=BS%20Computer%20Engineering%20(AI)%20%C2%B7%20Map%C3%BAa%20University&descAlignY=62&descSize=16&descColor=E5E7EB" width="100%" />
+<!-- Minimalist Neon/Cyberpunk Neural Network Header (save header.svg in your repo root) -->
+<img src="./header.svg" width="100%" alt="Justin Andre De Leon — Neural Network Banner" />
+
+<br /><br />
 
 <p align="center">
   <i>"Just innovate. One line of code at a time."</i>
@@ -9,13 +11,13 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/j-deleon/">
-    <img src="https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=C8102E" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0B0F19?style=for-the-badge&logo=linkedin&logoColor=00F0FF" alt="LinkedIn" />
   </a>
   <a href="https://justinovate.github.io/Portfolio-2026/">
-    <img src="https://img.shields.io/badge/Portfolio-18181B?style=for-the-badge&logo=googlechrome&logoColor=C8102E" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-0B0F19?style=for-the-badge&logo=googlechrome&logoColor=FF2A85" alt="Portfolio" />
   </a>
   <a href="mailto:justinandredeleon@gmail.com">
-    <img src="https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=C8102E" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-0B0F19?style=for-the-badge&logo=gmail&logoColor=9D4EDD" alt="Email" />
   </a>
 </p>
 
@@ -119,9 +121,6 @@
 
 ## Activity
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=justinovate&theme=dark&background=0D1117&border=30363D&ring=C8102E&fire=C8102E&currStreakLabel=C8102E&sideNums=E5E7EB&currStreakNum=FFFFFF&dates=8B949E)](https://git.io/streak-stats)
-
-<!-- Minimalist Footer Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:121212,50:6E0D1B,100:C8102E&height=90&section=footer" width="100%" />
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=justinovate&theme=dark&background=07090F&border=334155&ring=00F0FF&fire=FF2A85&currStreakLabel=00F0FF&sideNums=E5E7EB&currStreakNum=FFFFFF&dates=94A3B8)](https://git.io/streak-stats)
 
 </div>
