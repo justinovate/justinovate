@@ -1,69 +1,177 @@
-# 👋 About Me
+<div align="center">
 
-> *"Just innovate. One line of code at a time."*
+<h1>Justin Andre De Leon</h1>
 
-I'm a **Computer Engineering student at Mapúa University** specializing in **Artificial Intelligence**. I focus on **applied AI/ML, Python backends, and embedded systems**, while shipping web platforms with **Next.js, Tailwind CSS, and Supabase**.
+<p>
+  <b>BS Computer Engineering (AI Track) @ Mapúa University</b><br>
+  Edge AI • Computer Vision • Python Backends • Embedded Systems
+</p>
 
----
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&pause=1200&color=C8102E&center=true&vCenter=true&width=520&lines=Just+innovate.+One+line+of+code+at+a+time.;Edge+AI+%26+Computer+Vision+Builder;Python+%2B+C%2B%2B+%2B+ONNX+Runtime;Building+from+Hardware+to+Cloud" alt="Typing SVG" />
+</a>
 
-### ⚡ Quick Stats
+<br /><br />
 
-- 🎓 **Studying:** Computer Engineering (Specialized in Artificial Intelligence) @ Mapúa University
-- 🎯 **Focus:** Edge AI & Computer Vision, Python/RAG Systems & Embedded Hardware
-- 🚀 **Goal:** Build scalable, intelligent systems from hardware to deployment
-- 🌐 **Portfolio:** [justinovate.github.io/Portfolio-2026](https://justinovate.github.io/Portfolio-2026/)
+## Active Roadmap & Focus
 
----
+<table>
+  <thead>
+    <tr>
+      <th align="center">Track</th>
+      <th align="center">Target Focus</th>
+      <th align="center">End Goal</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><b>Edge AI & CV</b></td>
+      <td>YOLOv8 • INT8 PTQ Quantization • Multi-Label Classification • OpenCV</td>
+      <td>Real-time ARM64 CPU inference on Raspberry Pi 5</td>
+    </tr>
+    <tr>
+      <td align="center"><b>Systems & C++</b></td>
+      <td>Modern C++ • Linux (Ubuntu) • Memory & Threads • pybind11</td>
+      <td>Fast, reliable hardware-to-software pipelines</td>
+    </tr>
+    <tr>
+      <td align="center"><b>AI Backend & Data</b></td>
+      <td>FastAPI • PostgreSQL (pgvector) • RAG Pipelines • Streaming APIs</td>
+      <td>Production-ready AI apps & client delivery</td>
+    </tr>
+    <tr>
+      <td align="center"><b>MLOps & Theory</b></td>
+      <td>Docker • GitHub Actions • MLflow • Linear Algebra & Stats</td>
+      <td>Reproducible deployment & grad-school readiness</td>
+    </tr>
+  </tbody>
+</table>
 
-### 💻 Tech Stack
+<br />
 
-#### **Languages & Core**
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+## Technology Stack & Learning Roadmap
 
-#### **AI, Computer Vision & Edge**
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-005CED?style=for-the-badge&logo=onnx&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/scikit_learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
+<table>
+  <tr>
+    <td valign="top" align="center" width="50%">
+      <b>Core Languages</b>
+      <br /><br />
+      <table>
+        <tr>
+          <td align="center" width="80"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="34" height="34" /><br />Python</td>
+          <td align="center" width="80"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="34" height="34" /><br />C++</td>
+          <td align="center" width="80"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="34" height="34" /><br />C</td>
+          <td align="center" width="80"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="34" height="34" /><br />TypeScript</td>
+        </tr>
+      </table>
+      <br />
+      <b>Backend & Data</b>
+      <br /><br />
+      <table>
+        <tr>
+          <td align="center" width="80"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="34" height="34" /><br />FastAPI</td>
+          <td align="center" width="80"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="34" height="34" /><br />Postgres</td>
+          <td align="center" width="80"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" width="34" height="34" /><br />Supabase</td>
+          <td align="center" width="80"><img src="https://www.svgrepo.com/show/331760/sql-database-generic.svg" width="34" height="34" /><br />SQL</td>
+        </tr>
+      </table>
+      <br />
+      <b>Web & UI Delivery</b>
+      <br /><br />
+      <table>
+        <tr>
+          <td align="center" width="80"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="34" height="34" /><br />Next.js</td>
+          <td align="center" width="80"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="34" height="34" /><br />React</td>
+          <td align="center" width="80"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="34" height="34" /><br />Tailwind</td>
+          <td align="center" width="80"><img src="https://streamlit.io/images/brand/streamlit-mark-color.png" width="34" height="34" /><br />Streamlit</td>
+        </tr>
+      </table>
+    </td>
+    <td valign="top" align="center" width="50%">
+      <b>AI, Vision & Edge Inference</b>
+      <br /><br />
+      <table>
+        <tr>
+          <td align="center" width="80"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="34" height="34" /><br />PyTorch</td>
+          <td align="center" width="80"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" width="34" height="34" /><br />OpenCV</td>
+          <td align="center" width="80"><img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" width="34" height="34" /><br />HF</td>
+          <td align="center" width="80"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="34" height="34" /><br />Scikit</td>
+        </tr>
+        <tr>
+          <td align="center" width="80"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="34" height="34" /><br />NumPy</td>
+          <td align="center" width="80"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="34" height="34" /><br />Pandas</td>
+          <td align="center" width="80"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c0/ONNX_logo_main.svg" width="34" height="34" /><br />ONNX</td>
+          <td align="center" width="80"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="34" height="34" /><br />Matplotlib</td>
+        </tr>
+      </table>
+      <br />
+      <b>Systems, MLOps & Hardware</b>
+      <br /><br />
+      <table>
+        <tr>
+          <td align="center" width="80"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="34" height="34" /><br />Linux</td>
+          <td align="center" width="80"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="34" height="34" /><br />Docker</td>
+          <td align="center" width="80"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="34" height="34" /><br />Git</td>
+          <td align="center" width="80"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" width="34" height="34" /><br />Actions</td>
+        </tr>
+        <tr>
+          <td align="center" width="80"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/raspberrypi/raspberrypi-original.svg" width="34" height="34" /><br />RPi 5</td>
+          <td align="center" width="80"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" width="34" height="34" /><br />Arduino</td>
+          <td align="center" width="80"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" width="34" height="34" /><br />AWS</td>
+          <td align="center" width="80"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" width="34" height="34" /><br />Vercel</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
 
-#### **Backend, Data & DevOps**
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+<br />
 
-#### **Hardware & Embedded**
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
+## Live Projects
 
-#### **Web & Client Delivery**
-![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Tailwind CSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+<table>
+  <thead>
+    <tr>
+      <th align="left">Project</th>
+      <th align="left">Stack</th>
+      <th align="left">Description</th>
+      <th align="center">Link</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>Career Path Navigator</b></td>
+      <td><code>Python</code> <code>RAG/LLMs</code> <code>NLP</code></td>
+      <td>RAG-powered academic and career guidance platform.</td>
+      <td align="center"><a href="https://career-path-navigator-mu3b.onrender.com">Demo</a></td>
+    </tr>
+    <tr>
+      <td><b>IEEE-MUSB Member Hub</b></td>
+      <td><code>Next.js</code> <code>Tailwind</code> <code>Supabase</code></td>
+      <td>Full-stack branch management platform with Supabase RLS verification.</td>
+      <td align="center"><a href="https://ieee-musb.vercel.app/">Demo</a></td>
+    </tr>
+    <tr>
+      <td><b>I3CTS 2027 Conference</b></td>
+      <td><code>React</code> <code>Vite</code> <code>Tailwind</code></td>
+      <td>Official web platform for an international IEEE computing & technology conference.</td>
+      <td align="center"><a href="https://i3cts.org">Site</a></td>
+    </tr>
+  </tbody>
+</table>
 
----
+<br />
 
-### 🚀 Featured Execution Logs
+## Connect with Me
 
-| Project | Tech Stack | Description | Status / Link |
-| :--- | :--- | :--- | :--- |
-| **Career Path Navigator** | `Python` `RAG/LLMs` `NLP` | RAG-powered academic and career guidance platform. | [Demo](https://career-path-navigator-mu3b.onrender.com) |
-| **IEEE-MUSB Member Hub** | `Next.js` `Tailwind` `Supabase` | Full-stack branch management platform with Supabase RLS verification. | [Demo](https://ieee-musb.vercel.app/) |
-| **I3CTS 2027 Conference** | `React` `Vite` `Tailwind` | Official web platform for an international IEEE computing & technology conference. | [Site](https://i3cts.org) |
+<p align="center">
+  <a href="https://www.linkedin.com/in/j-deleon/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://justinovate.github.io/Portfolio-2026/"><img src="https://img.shields.io/badge/Portfolio-12100E?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:justinandredeleon@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
----
-
-### 📫 Connect with Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/j-deleon/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-12100E?style=for-the-badge&logo=firefox&logoColor=white)](https://justinovate.github.io/Portfolio-2026/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:justinandredeleon@gmail.com)
+<br />
 
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=justinovate&theme=dracula)](https://git.io/streak-stats)
+
+</div>
