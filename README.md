@@ -117,6 +117,21 @@
 
 <br />
 
+<details>
+<summary><b>Personal Engineering Roadmap (Click to Expand)</b></summary>
+<br />
+
+| Track | Focus Areas | Goal |
+| :--- | :--- | :--- |
+| **Edge AI & CV** | YOLOv8 • INT8 PTQ Quantization • Multi-Label Classification • OpenCV | Real-time ARM64 CPU inference on Raspberry Pi 5 |
+| **Systems & C++** | Modern C++ • Linux (Ubuntu) • Memory & Threads • `pybind11` | Fast, reliable hardware-to-software pipelines |
+| **AI Backend & Data** | FastAPI • PostgreSQL (`pgvector`) • RAG Pipelines • Streaming APIs | Production-ready AI apps & client delivery |
+| **MLOps & Theory** | Docker • GitHub Actions • MLflow • Linear Algebra & Stats | Reproducible deployment & grad-school readiness |
+
+</details>
+
+<br />
+
 ## Activity
 
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=justinovate&theme=dark&background=0D1117&border=30363D&ring=C8102E&fire=C8102E&currStreakLabel=C8102E&sideNums=E5E7EB&currStreakNum=FFFFFF&dates=8B949E)](https://git.io/streak-stats)
